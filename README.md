@@ -18,7 +18,7 @@ dengan teks tidak boleh mengandung `|` dan harga harus berupa angka bulat tanpa 
 ## Cara Penggunaan
 1. **Kompilasi:**
    ```bash
-   gcc main.c -o inventory.exe
+   gcc main.c -o main.exe
    ```
    *(Di Code::Blocks, tekan **F9**.)*
 2. **Jalankan:** Pastikan `inventory.txt` berada di folder yang sama, lalu jalankan `main.exe`.
