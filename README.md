@@ -1,4 +1,5 @@
 # FinalProject-Daspro
+Nama: Muhammad Afif Rahmani      NRP: 5025261170
 Program berbasis bahasa C untuk mengelola daftar inventori toko bangunan ke dalam 5 kelompok (Semen, Cat, Keramik, Sanitasi, dan Elektronik) dengan penyimpanan file teks `inventory.txt`.
 
 ## Daftar file, fungsi masing-masing file, dan format isi file data
